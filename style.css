@@ -1,0 +1,44 @@
+body{
+    margin: auto;
+    padding: 0;
+}
+.container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.header-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 20%;
+}
+.header-container h1{
+    font-family: Arial Black;
+    color: #5b8de3;
+    
+    
+}
+.header-container h4{
+    font-family: Consolas;
+    font-weight: 300;
+    font-size: small;
+}
+.first-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    height: 20%;
+    background-color: antiquewhite;
+    gap: 10px;
+}
+.finance-details{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    width: 30px;
+    height: 50px;
+    background-color: aqua;
+}

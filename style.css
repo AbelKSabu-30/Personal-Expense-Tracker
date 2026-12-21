@@ -6,39 +6,56 @@ body{
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background-color: #fafcfc;
 }
 .header-container{
     display: flex;
     align-items: center;
-    justify-content: center;
+    
     flex-direction: column;
     height: 20%;
 }
 .header-container h1{
     font-family: Arial Black;
     color: #5b8de3;
-    
-    
 }
 .header-container h4{
     font-family: Consolas;
     font-weight: 300;
     font-size: small;
+    margin-top: -20px;
 }
 .first-cards{
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: row;
-    height: 20%;
-    background-color: antiquewhite;
-    gap: 10px;
+    height: 180px;
+    gap: 20px;
 }
 .finance-details{
     display: flex;
     align-items: center;
-    flex-direction: row;
-    width: 30px;
-    height: 50px;
-    background-color: aqua;
+    flex-direction: column;
+    width: 345px;
+    height: 150px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px #0000001a, 0 8px 16px #0000001a;
+    border-radius: 17px;
+}
+.card-title{
+    font-family: Arial Black;
+    color: #646666;
+    font-size: 15px;
+}
+.money{
+    font-family: monospace;
+    color: #5b8de3;
+    font-size: 20px;
+    font-weight: bold;
+}
+.duration{
+    font-family: Consolas;
+    font-weight: lighter;
+    font-size: smaller;
 }

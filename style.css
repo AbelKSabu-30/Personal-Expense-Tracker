@@ -64,15 +64,72 @@ body{
     justify-content: center;
     align-items: center;
     flex-direction: row;
-    background-color: aqua;
     height: 307px;
     gap: 20px;
 }
 .functionalities{
     display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: bisque;
-    width: 345px;
+    background-color: #fff;
+    width: 307px;
     height: 295px;
+    flex-direction: column;
+    box-shadow: 0 2px 4px #0000001a, 0 8px 16px #0000001a;
+    border-radius: 17px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.functionalities h2{
+    font-family: Arial Black;
+    font-size: large;
+    color: #5b8de3;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    padding-top: 7px;
+}
+.form-group label{
+    font-family: monospace;
+    font-size: larger;
+}
+.form-group input,.form-group select{
+    border: 1px solid grey;
+    outline: none;
+    border-radius: 5px;
+    background-color: #fff;
+    width: 100%;
+    height: 34px;
+    margin-top: 7px;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+.form-row{
+    display: flex;
+    flex: 1;
+    gap: 28px;
+}
+form button{
+    background-color: #5b8de3;
+    border: none;
+    height: 30px;
+    margin-top: 3px;
+    color: #fff;
+    border-radius: 5px;
+    outline: none;
+    font-family: monospace;
+}
+/* Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
 }

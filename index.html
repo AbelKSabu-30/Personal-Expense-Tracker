@@ -37,7 +37,7 @@
         <div class="second-cards">
             <div class="functionalities">
                 <h2><i class="fa-solid fa-circle-plus"></i>Add New Expense</h2>
-                <form action="/submit">
+                <form id="expense-form">
                     <div class="form-group">
                         <label for="description">Description</label>
                         <input type="text" placeholder="What was this expense for?" id="description" required>
@@ -65,16 +65,23 @@
                             <option value="">Other</option>
                         </select>
                     </div>
-                    <button><i class="fa-solid fa-floppy-disk"></i>Add Expense</button>
+                    <button type="submit" id="submit-btn"><i class="fa-solid fa-floppy-disk"></i>Add Expense</button>
+                    <button type="button" id="cancel-edit" hidden>
+                        Cancel Edit
+                    </button>
                 </form>
             </div>
             <div class="functionalities">
                 <h2><i class="fa-solid fa-list"></i>Expense List</h2>
+                <div class="expense-list" id="expense-list">
+                    <p>No Expenses Added</p>
+                </div>
             </div>
             <div class="functionalities">
                 <h2><i class="fa-solid fa-chart-pie"></i>Expense Overview</h2>
             </div>
         </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
